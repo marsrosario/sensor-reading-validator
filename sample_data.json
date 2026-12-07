@@ -1,0 +1,17 @@
+[
+  {
+    "sensor": "greenhouse",
+    "value": "23.5"
+  },
+  {
+    "sensor": "freezer",
+    "value": "not available"
+  },
+  {
+    "value": "18.0"
+  },
+  {
+    "sensor": "boiler",
+    "value": "140"
+  }
+]
