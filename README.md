@@ -17,4 +17,4 @@ Upload the repository contents, then in GitHub Pages settings choose the main br
 
 ## Project provenance
 
-This educational project is based on a Mimo Python practice exercise. The dashboard, expanded logic, tests and documentation were developed with AI assistance. All practice data is fictional. No company data or credentials are included. Verify that the applicable Mimo course terms permit sharing before publishing.
+This educational project is based on a Mimo Python practice exercise. The dashboard, expanded logic, tests and documentation were developed with AI assistance. All practice data is fictional. No company data or credentials are included.
